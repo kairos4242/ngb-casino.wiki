@@ -1,0 +1,1 @@
+Welcome to the ngb-casino wiki! Planning to put documentation here but this may change, stay tuned.
